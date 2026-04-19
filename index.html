@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>送给小王子&小公主</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="heart"></div>
+        
+        <h1>睿珺姐姐，生日快乐！</h1>
+        
+        <div class="photo-frame">
+            <img src="picture.jpg" >
+        </div>
+
+
+        <button class="btn" id="openBtn" onclick="showLetter()">点击领取惊喜</button>
+
+        <div id="letter" class="letter-card" style="display: none;">
+            <div class="letter-content">
+                <h3>To: 睿珺姐姐</h3>
+                <p>不知道你猜到我昨天晚上的“正事”是什么没有，</p>
+                <p>这个祝福可能有点晚，希望你别怪我呀~</p>
+                <p>恭喜你解锁了自己的第18+2年🎂</p>
+                <p>其实我有好多话想和你说</p>
+                <p>但是想了想我文笔也不好，而且你过生日我还是不许愿了😕</p>
+                <p>不过怎么说呢emmm，我还是小小期待自己能在你的愿望里呀</p>
+                <p>谢谢你的陪伴</p>
+                <p>不管未来如何，现在的我非常确幸自己很快乐</p>
+                <p>送你一个小小的礼物还请你收下</p>
+                <p>因为我记得你当时说你想买相机来着我就先给你个代餐hhh</p>
+                <p>去定格自己的可爱叭，小姐姐~</p>
+                <p>祝你以后的日子更加幸福，快乐</p>
+                <p>往后的人生愈发恣意，从容</p>
+                <p style="text-align: right; margin-top: 20px;">—— 你的ybgg</p>
+                <button class="close-btn" onclick="closeLetter()">收起信件</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showLetter() {
+            // 隐藏按钮，平滑显示贺卡
+            document.getElementById('openBtn').style.display = 'none';
+            const letter = document.getElementById('letter');
+            letter.style.display = 'block';
+        }
+
+        function closeLetter() {
+            // 隐藏贺卡，恢复按钮
+            document.getElementById('letter').style.display = 'none';
+            document.getElementById('openBtn').style.display = 'inline-block';
+        }
+    </script>
+</body>
+</html>
